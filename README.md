@@ -74,7 +74,12 @@ jupyter notebook notebooks/
 
 Notebooks 02 to 07 run with the files in this repository. Notebook 01 also needs the raw archive, which is not included ([how to get it](data/README.md)).
 
-Notebooks 03 to 07 overwrite the files in `results/`. The parameters saved in `results/*/params.json` are the ones used in the report. The Optuna search for the PCA model can select different parameters with other library versions, because many configurations have almost the same score on 13 crises.
+Notebooks 03 to 07 overwrite the files in `results/`. The parameters in `results/*/params.json` are the ones used in the report, and with them every model gives the published scores.
+
+Two results depend on the software versions, so keep the ones in `requirements.txt`:
+
+- **Robust Mahalanobis:** with scikit-learn 1.8 the robust covariance estimate changes and the test F1 goes from 0.53 to 0.44 (6 crises instead of 7), the same as the 3σ baseline.
+- **PCA absorption ratio:** the Optuna search in notebook 05 can select other parameters on another machine, because many configurations tie on 13 crises. In our repeated runs the test F1 was between 0.25 and 0.39.
 
 ## Data and licence
 
