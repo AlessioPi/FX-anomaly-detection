@@ -1,0 +1,8 @@
+# Raw archive: not redistributed, see data/README.md
+data/archive/
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
