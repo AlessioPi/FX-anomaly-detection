@@ -1,0 +1,12 @@
+{
+  "model": "ensemble fisher (best TUNE subset)",
+  "author": "team",
+  "params": {
+    "members": [
+      "bocpd",
+      "isolation_forest"
+    ],
+    "rule": "fisher"
+  },
+  "eval_cell_version": "2026-12-12"
+}

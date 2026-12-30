@@ -1,0 +1,20 @@
+{
+  "model": "isolation_forest",
+  "author": "Davide Redaelli",
+  "params": {
+    "features": [
+      "dispersion",
+      "drawdown"
+    ],
+    "view": "market",
+    "one_sided": true,
+    "smooth": 2,
+    "dd_w": 74,
+    "n_estimators": 100,
+    "max_features": 1.0,
+    "max_samples": 256,
+    "random_state": 42
+  },
+  "eval_cell_version": "2026-12-12",
+  "saved": "2026-12-14T15:14:28.807523"
+}

@@ -1,0 +1,17 @@
+{
+  "model": "bocpd",
+  "author": "Alessio Pizzini",
+  "params": {
+    "features": [
+      "chf_factor",
+      "log_vol5"
+    ],
+    "score_type": "surprise",
+    "expected_run": 240.2,
+    "kappa0": 1.0,
+    "alpha0": 1.0,
+    "beta0": 1.0
+  },
+  "eval_cell_version": "2026-12-12",
+  "saved": "2026-12-14T15:45:44.669367"
+}

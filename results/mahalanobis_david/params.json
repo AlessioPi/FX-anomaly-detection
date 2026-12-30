@@ -1,0 +1,12 @@
+{
+  "model": "mahalanobis_david",
+  "author": "David Kisteleki",
+  "params": {
+    "window": 120,
+    "standardize": false,
+    "smooth_agg": "mean",
+    "smooth_window": 7
+  },
+  "eval_cell_version": "2026-12-12",
+  "saved": "2026-12-16T18:36:49.940396"
+}

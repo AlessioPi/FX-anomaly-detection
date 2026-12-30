@@ -1,0 +1,16 @@
+{
+  "model": "kdd_pca_absorption",
+  "author": "Zsombor Ádám",
+  "params": {
+    "clip": 6.0,
+    "matrix": "cov",
+    "method": "window",
+    "n_comp": 2,
+    "variant": "ratio",
+    "vol_weight": 2.0,
+    "window": 70,
+    "z_window": 450
+  },
+  "eval_cell_version": "2026-12-12",
+  "saved": "2026-12-14T19:31:52.787348"
+}

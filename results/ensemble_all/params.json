@@ -1,0 +1,14 @@
+{
+  "model": "ensemble fisher (all models)",
+  "author": "team",
+  "params": {
+    "members": [
+      "bocpd",
+      "isolation_forest",
+      "kdd_pca_absorption",
+      "mahalanobis_david"
+    ],
+    "rule": "fisher"
+  },
+  "eval_cell_version": "2026-12-12"
+}
