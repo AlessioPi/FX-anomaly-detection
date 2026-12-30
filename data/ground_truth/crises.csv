@@ -1,0 +1,43 @@
+date,source,description,value,measure,pair,category,weight
+1999-01-14,VIX,VIX closing-price peak,32.98,VIX close,,2,2
+2000-04-14,VIX,VIX closing-price peak,33.49,VIX close,,2,2
+2000-12-20,VIX,VIX closing-price peak,31.74,VIX close,,2,2
+2001-04-03,VIX,VIX closing-price peak,34.72,VIX close,,2,2
+2001-09-20,VIX,VIX closing-price peak,43.74,VIX close,,4,4
+2002-08-05,VIX,VIX closing-price peak,45.08,VIX close,,4,4
+2002-10-29,VIX,VIX closing-price peak,32.27,VIX close,,2,2
+2003-01-27,VIX,VIX closing-price peak,34.69,VIX close,,2,2
+2007-08-16,VIX,VIX closing-price peak,30.83,VIX close,,2,2
+2007-11-12,VIX,VIX closing-price peak,31.09,VIX close,,2,2
+2008-03-17,VIX,VIX closing-price peak,32.24,VIX close,,2,2
+2008-11-20,VIX,VIX closing-price peak,80.86,VIX close,,5,5
+2009-03-02,VIX,VIX closing-price peak,52.65,VIX close,,5,5
+2009-03-12,CHF,SNB starts FX interventions to weaken the franc,3.86,"max 1-day CHF move (%), ECB fixings",JPY/CHF,4,4
+2009-06-16,VIX,VIX closing-price peak,32.68,VIX close,,2,2
+2009-10-30,VIX,VIX closing-price peak,30.69,VIX close,,2,2
+2010-05-20,VIX,VIX closing-price peak,45.79,VIX close,,4,4
+2011-08-08,VIX,VIX closing-price peak,48.0,VIX close,,4,4
+2011-08-09,CHF,Franc reaches near parity with the euro (record high),2.84,"max 1-day CHF move (%), ECB fixings",GBP/CHF,3,3
+2011-09-06,CHF,SNB introduces the 1.20 EUR/CHF floor,8.19,"max 1-day CHF move (%), ECB fixings",USD/CHF,5,5
+2011-11-09,VIX,VIX closing-price peak,36.16,VIX close,,3,3
+2014-12-18,CHF,SNB introduces negative interest rates,1.67,"max 1-day CHF move (%), ECB fixings",USD/CHF,2,2
+2015-01-15,CHF,SNB abandons the EUR/CHF floor (Frankenshock),15.55,"max 1-day CHF move (%), ECB fixings",EUR/CHF,5,5
+2015-08-24,VIX,VIX closing-price peak,40.74,VIX close,,4,4
+2016-06-24,CHF,Brexit referendum result,5.91,"max 1-day CHF move (%), ECB fixings",GBP/CHF,5,5
+2018-02-05,VIX,VIX closing-price peak,37.32,VIX close,,3,3
+2018-12-24,VIX,VIX closing-price peak,36.07,VIX close,,3,3
+2020-03-16,VIX,VIX closing-price peak,82.69,VIX close,,5,5
+2020-06-11,VIX,VIX closing-price peak,40.79,VIX close,,4,4
+2020-10-28,VIX,VIX closing-price peak,40.28,VIX close,,4,4
+2021-01-27,VIX,VIX closing-price peak,37.21,VIX close,,3,3
+2021-12-01,VIX,VIX closing-price peak,31.12,VIX close,,2,2
+2022-03-07,VIX,VIX closing-price peak,36.45,VIX close,,3,3
+2022-06-13,VIX,VIX closing-price peak,34.02,VIX close,,2,2
+2022-06-16,CHF,SNB surprise 50bp hike,2.85,"max 1-day CHF move (%), ECB fixings",EUR/CHF,3,3
+2022-09-23,CHF,"UK mini-budget, GBP crash",2.31,"max 1-day CHF move (%), ECB fixings",GBP/CHF,3,3
+2022-10-11,VIX,VIX closing-price peak,33.63,VIX close,,2,2
+2023-03-15,CHF,Credit Suisse crisis (UBS takeover on 19 Mar),2.65,"max 1-day CHF move (%), ECB fixings",JPY/CHF,3,3
+2024-03-21,CHF,SNB surprise first rate cut,1.11,"max 1-day CHF move (%), ECB fixings",EUR/CHF,2,2
+2024-08-05,VIX,VIX closing-price peak,38.57,VIX close,,3,3
+2025-04-08,VIX,VIX closing-price peak,52.33,VIX close,,5,5
+2026-03-27,VIX,VIX closing-price peak,31.05,VIX close,,2,2
